@@ -21,3 +21,14 @@
 | `album_id`      | integer      |    |
 | `created_at`      | datetime      |   not null |
 | `updated_at`      | datetime      |   not null |
+
+# `comments`
+
+| Column        | Datatype      | Details |
+| ------------- |:-------------:| -----:|
+| `id`      | integer | not null, primary key, unique |
+| `body`      | text      |   not null |
+| `author_id`      | integer      |  not null, indexed, foreign key  |
+| `track_id` | integer      |   not null, indexed, foreign key |
+| `created_at`      | datetime      |   not null |
+| `updated_at`      | datetime      |   not null |
