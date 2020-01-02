@@ -1,4 +1,4 @@
-#User
+# users
 
 | Column        | Datatype      | Details |
 | ------------- |:-------------:| -----:|
