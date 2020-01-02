@@ -10,14 +10,14 @@
 | `created_at`      | datetime      |   not null |
 | `updated_at`      | datetime      |   not null |
 
-# songs
+# `songs`
 
 | Column        | Datatype      | Details |
 | ------------- |:-------------:| -----:|
 | `id`      | integer | not null, primary key, unique |
-| `username`      | string      |   not null, indexed, unique |
-| `email`      | string      |   not null, indexed, unique |
-| `password_digest` | string      |   not null |
-| `session_token`      | string      |   not null, indexed, unique |
+| `title`      | string      |   not null |
+| `img_url`      | string      |    |
+| `artist_id` | integer      |   not null, indexed, foreign key |
+| `album_id`      | integer      |    |
 | `created_at`      | datetime      |   not null |
 | `updated_at`      | datetime      |   not null |
