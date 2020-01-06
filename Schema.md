@@ -10,25 +10,62 @@
 | `created_at`      | datetime      |   not null |
 | `updated_at`      | datetime      |   not null |
 
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
+
 # `songs`
 
 | Column        | Datatype      | Details |
 | ------------- |:-------------:| -----:|
-| `id`      | integer | not null, primary key, unique |
-| `title`      | string      |   not null |
-| `img_url`      | string      |    |
-| `artist_id` | integer      |   not null, indexed, foreign key |
-| `album_id`      | integer      |    |
-| `created_at`      | datetime      |   not null |
-| `updated_at`      | datetime      |   not null |
+| `id`          | integer       | not null, primary key, unique |
+| `title`       | string        |   not null |
+| `img_url`     | string        |    |
+| `artist_id`   | integer       |   not null, indexed, foreign key |
+| `album_id`    | integer       |    |
+| `created_at`  | datetime      |   not null |
+| `updated_at`  | datetime      |   not null |
+
+* index on `artist_id`
+* index on `album_id`
+
+# `albums`
+
+| Column        | Datatype      | Details |
+| ------------- |:-------------:| -----:|
+| `id`          | integer       | not null, primary key, unique |
+| `title`       | string        |   not null |
+| `img_url`     | string        |    |
+| `artist_id`   | integer       |   not null, indexed, foreign key |
+| `created_at`  | datetime      |   not null |
+| `updated_at`  | datetime      |   not null |
+
+* index on `artist_id`
+
+# `likes`
+
+| Column        | Datatype      | Details |
+| ------------- |:-------------:| -----:|
+| `id`          | integer       | not null, primary key, unique |
+| `body`        | text          |   not null |
+| `user_id`     | integer       |  not null, indexed, foreign key  |
+| `song_id`     | integer       |   not null, indexed, foreign key |
+| `created_at`  | datetime      |   not null |
+| `updated_at`  | datetime      |   not null |
+
+* index on `user_id`
+* index on `song_id`
 
 # `comments`
 
 | Column        | Datatype      | Details |
 | ------------- |:-------------:| -----:|
-| `id`      | integer | not null, primary key, unique |
-| `body`      | text      |   not null |
-| `author_id`      | integer      |  not null, indexed, foreign key  |
-| `track_id` | integer      |   not null, indexed, foreign key |
-| `created_at`      | datetime      |   not null |
-| `updated_at`      | datetime      |   not null |
+| `id`          | integer       | not null, primary key, unique |
+| `body`        | text          |   not null |
+| `user_id`     | integer       |  not null, indexed, foreign key  |
+| `song_id`     | integer       |   not null, indexed, foreign key |
+| `created_at`  | datetime      |   not null |
+| `updated_at`  | datetime      |   not null |
+
+* index on `user_id`
+* index on `song_id`
