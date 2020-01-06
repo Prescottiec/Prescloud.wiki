@@ -1,3 +1,5 @@
+``` javascript
+
 {
   entities: {
     users: {
@@ -31,3 +33,5 @@
     }
   }, 
 }
+
+```
