@@ -23,5 +23,8 @@ Prescloud is a SoundCloud clone which is a music sharing website that enables it
 * Pause
 * Skip forward
 * Skip backward
-* Loop Track
-* Scrolling through track
+* BONUS: Loop Track
+* BONUS: Scrolling through track
+
+## 5. Comments
+* 
