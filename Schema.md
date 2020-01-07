@@ -20,7 +20,6 @@
 | ------------- |:-------------:| -----:|
 | `id`          | integer       | not null, primary key, unique |
 | `title`       | string        |   not null |
-| `img_url`     | string        |    |
 | `artist_id`   | integer       |   not null, indexed, foreign key |
 | `album_id`    | integer       |    |
 | `created_at`  | datetime      |   not null |
