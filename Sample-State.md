@@ -19,7 +19,7 @@
         email: "walkersam@gmail.com",
       }
     },
-    songs: {
+    tracks: {
       21: {
         id: 11,
         title: "Just My Imagination",
@@ -43,17 +43,17 @@
       1: {
           body: "FIREEEEE",
           userId: 40,
-          songId: 11
+          trackId: 11
       },
       10: {
           body: "banger",
           userId: 50,
-          songId: 10
+          trackId: 10
       },
       20: {
           body: "hella good",
           userId: 60,
-          songId: 12
+          trackId: 12
       },
     }
   }, 
@@ -62,7 +62,7 @@
   },
   errors: {
     loginErrors: ["Incorrect username/password combination"],
-    songErrors: ["Song title cannot be blank"],
+    trackErrors: ["Track title cannot be blank"],
     commentErrors: ["Body cannot be blank"]
   },
   session: { currentUserId: 25 }
