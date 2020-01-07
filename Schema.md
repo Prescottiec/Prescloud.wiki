@@ -14,7 +14,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# `songs`
+# `tracks`
 
 | Column        | Datatype      | Details |
 | ------------- |:-------------:| -----:|
@@ -49,12 +49,12 @@
 | `id`          | integer       | not null, primary key, unique |
 | `body`        | text          |   not null |
 | `user_id`     | integer       |  not null, indexed, foreign key  |
-| `song_id`     | integer       |   not null, indexed, foreign key |
+| `track_id`     | integer       |   not null, indexed, foreign key |
 | `created_at`  | datetime      |   not null |
 | `updated_at`  | datetime      |   not null |
 
 * index on `user_id`
-* index on `song_id`
+* index on `track_id`
 
 # `comments`
 
@@ -63,9 +63,9 @@
 | `id`          | integer       | not null, primary key, unique |
 | `body`        | text          |   not null |
 | `user_id`     | integer       |  not null, indexed, foreign key  |
-| `song_id`     | integer       |   not null, indexed, foreign key |
+| `track_id`     | integer       |   not null, indexed, foreign key |
 | `created_at`  | datetime      |   not null |
 | `updated_at`  | datetime      |   not null |
 
 * index on `user_id`
-* index on `song_id`
+* index on `track_id`
