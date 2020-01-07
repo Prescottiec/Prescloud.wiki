@@ -34,7 +34,7 @@
 | ------------- |:-------------:| -----:|
 | `id`          | integer       | not null, primary key, unique |
 | `title`       | string        |   not null |
-| `img_url`     | string        |    |
+| `track_id`    | integer       |    |
 | `artist_id`   | integer       |   not null, indexed, foreign key |
 | `created_at`  | datetime      |   not null |
 | `updated_at`  | datetime      |   not null |
