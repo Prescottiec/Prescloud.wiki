@@ -21,12 +21,10 @@
 | `id`          | integer       | not null, primary key, unique |
 | `title`       | string        |   not null |
 | `artist_id`   | integer       |   not null, indexed, foreign key |
-| `album_id`    | integer       |    |
 | `created_at`  | datetime      |   not null |
 | `updated_at`  | datetime      |   not null |
 
 * index on `artist_id`
-* index on `album_id`
 
 # `albums`
 
