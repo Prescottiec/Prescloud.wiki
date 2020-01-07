@@ -12,3 +12,8 @@ The following routes, defined in App, will render components between `NavBar` an
 * `/discover`
   * `TrackIndex`
     * `TrackIndexItem`
+* `/users/:userId`
+  * `ProfileComponent`
+* `/tracks/:trackId`
+  * `TrackShow`
+  * `CommentComponent`
